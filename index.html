@@ -1038,6 +1038,12 @@ label{color:var(--soft) !important;}
 .prod:has(.pselo) h3{padding-right:46px;}
 .prod:has(.pselo) .selo{margin-right:46px;}
 #vitrine{padding-top:38px !important; margin-top:-14px;}
+/* form card: equal padding all round, no empty gap above the trust line */
+.card.form{padding:32px !important;}
+.card.form .err:empty{display:none;}
+.card.form .err{margin:12px 2px 0;}
+.card.form .confianca{margin:22px 0 0 !important;}
+@media (max-width:560px){.card.form{padding:24px 20px !important;}}
 
 </style>
 </head>
