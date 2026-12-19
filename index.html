@@ -7,7 +7,7 @@
 <meta name="description" content="Free Destiny Matrix calculator: draw your Matrix of Destiny chart from your birth date and preview every zone, from karmic tail to love and money. Complete readings as an instant PDF.">
 <!-- TODO: set your English domain here before publishing -->
 <link rel="canonical" href="https://amora-matrix.com/">
-<meta name="theme-color" content="#FBF6EF">
+<meta name="theme-color" content="#0B140E">
 <link rel="icon" href="data:image/svg%2Bxml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23F7F1DF'/%3E%3Cpolygon points='50,14 86,50 50,86 14,50' fill='none' stroke='%235B2E8C' stroke-width='4'/%3E%3Cpolygon points='24,24 76,24 76,76 24,76' fill='none' stroke='%235B2E8C' stroke-width='4'/%3E%3Ccircle cx='50' cy='50' r='9' fill='%23DD5F95'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_US">
@@ -16,9 +16,28 @@
 <meta property="og:description" content="Free Destiny Matrix calculator: draw your Matrix of Destiny chart from your birth date and preview every zone, from karmic tail to love and money. Complete readings as an instant PDF.">
 <meta property="og:url" content="https://amora-matrix.com/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600;1,700&family=Italiana&family=Jost:wght@300;400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-300-normal.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'Italiana';src:url(fonts/italiana-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Pinyon Script';src:url(fonts/pinyon-script-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-300-normal.woff2) format('woff2');font-weight:300;font-style:normal;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-500-italic.woff2) format('woff2');font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-600-normal.woff2) format('woff2');font-weight:600;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-600-italic.woff2) format('woff2');font-weight:600;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-700-normal.woff2) format('woff2');font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-700-italic.woff2) format('woff2');font-weight:700;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-800-normal.woff2) format('woff2');font-weight:800;font-style:normal;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-800-italic.woff2) format('woff2');font-weight:800;font-style:italic;font-display:swap}
+</style>
 <style>
   :root{
     /* paleta dos posts @amoradestinymatrix */
@@ -847,6 +866,180 @@
   @media(max-width:640px){ .ac-inc ul{grid-template-columns:1fr} #ac-frame{margin:0 -10px; width:calc(100% + 20px)} }
 </style>
 <script type="application/ld+json" data-seo>[{"@context": "https://schema.org", "@type": "WebSite", "name": "Amora Matrix", "url": "https://amora-matrix.com/", "description": "Free Destiny Matrix calculator: draw your Matrix of Destiny chart from your birth date and preview every zone, from karmic tail to love and money. Complete readings as an instant PDF."}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is the reading the same thing I see here on the site?", "acceptedAnswer": {"@type": "Answer", "text": "No. What the site gives you is the general meaning of each arcana on your chart — a preview. The complete reading is built from your specific combination, with the arcana in conversation with one another, and each section is several times the length of what you read here."}}, {"@type": "Question", "name": "Do I need to know my time of birth?", "acceptedAnswer": {"@type": "Answer", "text": "No. Unlike an astrological birth chart, the Matrix of Destiny is calculated from the day, month, and year alone. That is enough to draw the entire chart."}}, {"@type": "Question", "name": "How do I receive it?", "acceptedAnswer": {"@type": "Answer", "text": "Right away. Once your payment is confirmed, open the reading page (link in the footer and in your purchase email), sign in with the email you bought with, type the name and date of birth, and the PDF downloads to your device in seconds. You can return to that page and download it again at any time."}}, {"@type": "Question", "name": "Is it useful if I know nothing about tarot?", "acceptedAnswer": {"@type": "Answer", "text": "It is, and that is exactly why it is written this way. Each arcana is introduced by name and explained in plain language, with no jargon. You do not need to know anything before you start reading."}}, {"@type": "Question", "name": "Can I order a reading for someone else?", "acceptedAnswer": {"@type": "Answer", "text": "You can, and it tends to make a very well-received gift. Each purchase covers one date of birth, so buy one reading for each person and type in their name and date when you open it."}}, {"@type": "Question", "name": "Can I use one purchase for more than one date?", "acceptedAnswer": {"@type": "Answer", "text": "No. When you confirm a name and date, that purchase is set to them. You can download the same reading again as often as you like, but a different date needs a new purchase. Check the date before you confirm."}}, {"@type": "Question", "name": "I paid but cannot get in. What now?", "acceptedAnswer": {"@type": "Answer", "text": "Use the exact email you gave at checkout, and give it a minute after payment. If it still does not open, message me on WhatsApp and I will sort it out."}}, {"@type": "Question", "name": "Does this replace therapy or professional advice?", "acceptedAnswer": {"@type": "Answer", "text": "No. The reading is a tool for self-knowledge and reflection, made to help you look at your own story with fresh eyes. It does not replace psychological, medical, legal, or financial support."}}]}]</script>
+<style id="jardim">
+/* ==================== SECRET GARDEN ====================
+   Camada de estilo por cima do site atual: tudo que calcula e vende
+   continua igual; muda só a roupa. Renda, moldura e toalhinha são
+   arquivos separados (renda.svg, moldura.svg, toalhinha.svg) para
+   trocar pelas versões realistas depois. */
+:root{
+  --paper:#EEEADF; --paper2:#F5F1E8; --cream:#FBF8F1; --lav:#F2ECE0;
+  --ink:#2F1A1E; --soft:#5B4248; --faint:#7A6668;
+  --violet:#6B2D3C; --violet-deep:#3E161A; --violet-mid:#A8456B;
+  --rose:#A8456B; --rose-pale:#F1DCD8;
+  --gold:#C9A25A; --gold-d:#8A6A2E; --verde:#0B140E;
+  --line:rgba(47,26,30,.16); --line-soft:rgba(201,162,90,.55);
+  --vidro:#FBF8F1; --vidro-forte:#FFFDF8; --vidro-borda:rgba(201,162,90,.45);
+  --sombra-lil:0 22px 44px -30px rgba(40,15,20,.45);
+  --renda:url(renda.svg);
+}
+body{background:var(--paper) !important; color:var(--ink);}
+.brilhos,.fundo{display:none !important;}
+.wrap{padding-top:0 !important;}
+
+/* faixas antigas em lilás: saem */
+.sobre::before,.passos::before,.dentro::before,.vitrine::before,.duvidas::before{display:none !important;}
+
+/* ---- tipografia: Italiana em caixa alta, cursiva só em palavras inteiras ---- */
+.sec-title,.final h2,.prod h3,.marca .mn{font-family:"Italiana",Georgia,serif !important; font-style:normal !important; font-weight:400 !important;}
+.sec-title{text-transform:uppercase; letter-spacing:.06em !important; color:var(--ink) !important; font-size:clamp(34px,5.4vw,56px) !important;}
+.sec-eyebrow{font-family:"Pinyon Script",cursive !important; font-style:normal !important; font-size:clamp(26px,3.4vw,34px) !important; color:var(--rose) !important; margin:0 0 2px !important; letter-spacing:0 !important;}
+.sec-title em{font-style:normal; color:var(--rose);}
+.prod h3{text-transform:uppercase; letter-spacing:.05em !important; font-size:25px !important;}
+body{font-family:"EB Garamond",Georgia,serif;}
+.lblock .lh,.chamado h3,.combo h3,.combo .por,.cp-titulo,.result-name{font-family:"EB Garamond",Georgia,serif !important; color:var(--violet) !important;}
+
+/* ---- topo ---- */
+.topbar{background:rgba(11,20,14,.86) !important; border-bottom:1px solid rgba(233,226,210,.18) !important; box-shadow:none !important;}
+.marca .mn{color:#E9E2D2 !important; text-transform:uppercase; letter-spacing:.14em !important; font-size:19px !important;}
+.marca svg polygon{stroke:#E9E2D2;} .marca svg circle{fill:var(--gold);}
+.topbar nav a{color:rgba(233,226,210,.82) !important;} .topbar nav a:hover{color:#fff !important;}
+.topbar nav a.ac-nav{color:var(--gold) !important;}
+
+/* ---- hero: jardim à noite ---- */
+.hero{width:100vw; margin-left:calc(50% - 50vw); padding:56px 20px 150px !important; color:#E9E2D2;
+  background:linear-gradient(180deg,rgba(5,10,7,.25),rgba(5,10,7,.10) 45%,rgba(5,10,7,.62)),url(hero.jpg) center/cover #07100b;}
+.hero::after{content:""; position:absolute; left:0; right:0; bottom:-1px; height:70px; background:var(--renda) repeat-x; background-size:auto 70px; transform:scaleY(-1); z-index:2; pointer-events:none;}
+.hero .mono{width:84px; height:116px; display:block; margin:0 auto 26px;}
+.hero .eyebrow{color:#E9E2D2 !important; font-family:"Jost",sans-serif !important; letter-spacing:.34em !important; text-transform:uppercase; font-size:13px !important; font-weight:400 !important; opacity:.85;}
+.hero .kicker{color:rgba(233,226,210,.82) !important; font-size:clamp(19px,2.4vw,24px) !important;}
+.hero h1{color:#F1EADB !important; text-transform:uppercase; letter-spacing:.08em !important; font-size:clamp(52px,10.5vw,118px) !important; text-shadow:0 2px 30px rgba(0,0,0,.45);}
+.hero .script{color:#E7C9C4 !important;}
+.hero .lede{color:rgba(233,226,210,.88) !important;}
+.gancho,.gancho:nth-child(n){background:rgba(233,226,210,.10) !important; border:1px solid rgba(233,226,210,.35) !important; color:#E9E2D2 !important; box-shadow:none !important;}
+.gancho b,.gancho:nth-child(n) b{color:#F3D9A6 !important;}
+.orbitas{display:none;}
+.hero-glyph{width:min(380px,80%) !important;}
+.aura::before{display:none !important;}
+#heroGlyph .hg-line{stroke:rgba(233,226,210,.30) !important;}
+#heroGlyph line{stroke:rgba(233,226,210,.28) !important;}
+#heroGlyph .hg-node{fill:#E9D7A8 !important; stroke:rgba(11,20,14,.6) !important;}
+#heroGlyph .hg-node.core{fill:#F3D9A6 !important;}
+#heroGlyph .faisca,#heroGlyph .hg-dust{fill:#F3D9A6 !important;}
+
+/* ---- cartões: papel com fio dourado ---- */
+.card.form,.chart-shell,.prod,.depo,.passo,.chamado,.cp-form,.faq details{
+  background:var(--vidro) !important; border:1px solid var(--vidro-borda) !important; border-radius:2px !important;
+  box-shadow:var(--sombra-lil) !important; position:relative;}
+.card.form::before,.chart-shell::before,.prod::before,.passo::before,.chamado::before,.cp-form::before{content:""; position:absolute; inset:6px; border:1px solid rgba(201,162,90,.32); pointer-events:none;}
+.card.form{margin-top:-70px !important; z-index:3;}
+.cp-pessoa{background:#fff !important; border-radius:2px !important;}
+select,input[type=text]{border-radius:2px !important; background-color:#fff !important; border-color:rgba(47,26,30,.18) !important;}
+.btn,.cta,.prod .buy,.combo .buy,.ac-btn{border-radius:0 !important; background:var(--violet-deep) !important; letter-spacing:.2em !important; text-transform:uppercase !important; font-size:13px !important; box-shadow:none !important;}
+.btn:hover,.cta:hover,.prod .buy:hover,.combo .buy:hover,.ac-btn:hover{background:var(--violet) !important;}
+.cta.ghost,.prod .buy.fantasma{background:transparent !important; color:var(--violet-deep) !important; border:1px solid var(--violet-deep) !important;}
+.btn::after{display:none;}
+label{color:var(--soft) !important;}
+.confianca i{background:var(--gold) !important;}
+.lblock{border-left-color:rgba(201,162,90,.6) !important;}
+.lblock.destaque{background:#F6EFE2 !important; border-left-color:var(--violet) !important;}
+.lblock .lz,.chamado .ce{color:var(--rose) !important;}
+.lblock .trio-num span.n{background:var(--violet) !important;}
+.prod .price{border-radius:0 !important;}
+.prod .selo,.ac-novo{background:var(--violet-deep) !important; border-radius:0 !important;}
+.prod li::before,.chamado li::before,.combo li::before{background:var(--gold) !important; border-radius:0 !important; transform:rotate(45deg) !important;}
+.combo{background:#F6EFE2 !important; border:1px solid var(--vidro-borda) !important; border-radius:2px !important;}
+.passo .pnum{background:var(--violet-deep) !important;}
+.caps li::before{color:var(--rose) !important;}
+
+/* ---- "the matrix of destiny" com a moldura oval ---- */
+.oval{float:right; position:relative; width:230px; aspect-ratio:460/580; margin:0 0 18px 34px; shape-outside:ellipse(50% 50%);}
+.oval .oval-foto{position:absolute; left:15%; top:12%; width:70%; height:76%; object-fit:cover; border-radius:50%; background:#F7F1DF;}
+.oval .oval-moldura{position:absolute; inset:0; width:100%; height:100%;}
+@media(max-width:640px){ .oval{float:none; margin:0 auto 26px; width:200px;} }
+
+/* ---- compatibilidade: faixa de flores escuras com renda ---- */
+.cp-sec{position:relative; width:100vw; margin-left:calc(50% - 50vw); margin-top:clamp(70px,9vw,100px) !important;
+  padding:120px max(20px,calc(50vw - 440px)) 130px !important;
+  background:linear-gradient(rgba(10,12,10,.60),rgba(10,12,10,.60)),url(flowers.jpg) center/cover #101410;}
+.cp-sec::before,.cp-sec::after{content:""; position:absolute; left:0; right:0; height:70px; background:var(--renda) repeat-x; background-size:auto 70px; pointer-events:none;}
+.cp-sec::before{top:-1px;}
+.cp-sec::after{bottom:-1px; transform:scaleY(-1);}
+.cp-sec > .sec-head .sec-title{color:#F1EADB !important;}
+.cp-sec > .sec-head .sec-eyebrow{color:#E7C9C4 !important;}
+.cp-sec > .sec-head .vitrine-lede{color:rgba(233,226,210,.85) !important;}
+#cpResult.show{background:var(--paper2); border:1px solid var(--vidro-borda); padding:clamp(24px,4vw,40px) clamp(16px,3vw,32px) !important; margin-top:36px;}
+
+/* ---- fecho: bordô com a toalhinha ---- */
+.camada-final{position:relative; width:100vw; margin-left:calc(50% - 50vw); padding:110px max(20px,calc(50vw - 460px)) 40px; background:#3E161A; margin-top:clamp(80px,10vw,120px);}
+.camada-final::before{content:"" !important; display:block !important; position:absolute !important; left:0 !important; right:0 !important; top:-1px !important; bottom:auto !important; width:auto !important; transform:none !important; height:70px !important; border:0 !important; border-radius:0 !important; box-shadow:none !important; background:var(--renda) repeat-x !important; background-size:auto 70px !important;}
+.camada-final .final{margin-top:0 !important; background:transparent !important; border:0 !important; box-shadow:none !important; color:#E9E2D2;}
+.final h2{color:#F1EADB !important; text-transform:uppercase; letter-spacing:.05em !important;}
+.final p{color:rgba(233,226,210,.82) !important;}
+.final .cta{background:#E9E2D2 !important; color:#3E161A !important;}
+.final .cta.ghost{background:transparent !important; color:#E9E2D2 !important; border-color:rgba(233,226,210,.6) !important;}
+.toalhinha{display:block; position:relative; width:min(340px,78vw); aspect-ratio:1; margin:0 auto 34px; text-decoration:none;}
+.toalhinha img{position:absolute; inset:0; width:100%; height:100%; transition:transform 1.6s;}
+.toalhinha:hover img{transform:rotate(10deg);}
+.toalhinha span{position:absolute; inset:0; display:flex; flex-direction:column; align-items:center; justify-content:center; color:#3E161A;}
+.toalhinha b{font:400 32px "Italiana",serif; text-transform:uppercase; letter-spacing:.06em;}
+.toalhinha i{font:400 12px "Jost",sans-serif; letter-spacing:.3em; text-transform:uppercase; font-style:normal; text-decoration:underline; text-underline-offset:5px;}
+.camada-final footer{border-top:1px solid rgba(233,226,210,.2) !important; color:rgba(233,226,210,.7) !important;}
+.camada-final footer a,.camada-final .frow a{color:#E9E2D2 !important;}
+.camada-final .fmini,.camada-final .fnote{color:rgba(233,226,210,.65) !important;}
+
+/* ---- barra e botão flutuante ---- */
+.barra{background:rgba(238,234,223,.97) !important; border-top:1px solid var(--vidro-borda) !important;}
+.flutua{background:var(--violet-deep) !important;}
+.faq summary{color:var(--violet-deep) !important;}
+.faq summary::after{border-color:var(--gold) !important;}
+.ac-inc{background:#F6EFE2 !important; border:1px solid var(--vidro-borda) !important; border-radius:2px !important;}
+.ac-inc li:before{color:var(--gold) !important;}
+@media(max-width:560px){
+  .hero{padding:40px 18px 120px !important;}
+  .hero::after,.cp-sec::before,.cp-sec::after,.camada-final::before{height:46px !important; background-size:auto 46px !important;}
+  .cp-sec{padding:90px 16px 100px !important;}
+}
+.wrap{padding-bottom:0 !important;}
+.toalhinha b{font-size:26px;}
+
+/* ---- peças realistas (Gemini) ---- */
+:root{--renda:url(renda.webp);}
+.hero::after,.cp-sec::before,.cp-sec::after{height:88px !important; background-size:auto 88px !important;}
+.camada-final::before{height:88px !important; background-size:auto 88px !important;}
+.oval{width:250px; aspect-ratio:805/1030;}
+.oval .oval-foto{left:17%; top:14.2%; width:66%; height:72.2%;}
+.oval .oval-moldura{filter:drop-shadow(0 10px 18px rgba(40,15,20,.35));}
+.toalhinha{width:min(360px,80vw); aspect-ratio:720/722;}
+.toalhinha img{filter:drop-shadow(0 12px 24px rgba(0,0,0,.35));}
+.toalhinha b{font-size:22px;}
+.toalhinha i{font-size:11px;}
+@media(max-width:560px){
+  .hero::after,.cp-sec::before,.cp-sec::after,.camada-final::before{height:58px !important; background-size:auto 58px !important;}
+  .oval{width:210px;}
+}
+
+/* ---- pintura de flores (Gemini) ---- */
+.cp-sec{background:linear-gradient(rgba(10,10,16,.45),rgba(10,10,16,.45)),url(flores-monet.jpg) center/cover #101410 !important;}
+
+/* ---- sem a matriz no topo; títulos em Cormorant ---- */
+.hero-glyph{display:none !important;}
+.hero{padding-bottom:170px !important;}
+.hero h1,.sec-title,.final h2,.prod h3,.toalhinha b{font-family:"Cormorant Garamond",Georgia,serif !important; font-weight:400 !important; font-style:normal !important;}
+.hero h1{font-weight:300 !important; letter-spacing:.1em !important; font-size:clamp(50px,10vw,112px) !important; line-height:1 !important;}
+.sec-title{letter-spacing:.08em !important;}
+.hero .mono{width:104px !important; height:auto !important; margin:0 auto 30px !important;}
+
+/* wax seal on each reading */
+.prod .pselo{position:absolute; top:-30px; right:-16px; width:82px; height:auto; z-index:3; transform:rotate(9deg); filter:drop-shadow(0 6px 8px rgba(40,12,16,.35)); pointer-events:none;}
+.prod.embreve .pselo{opacity:1; filter:drop-shadow(0 6px 8px rgba(40,12,16,.35));}
+@media (max-width:560px){.prod .pselo{width:70px; top:-14px; right:-8px;}}
+
+.prod:has(.pselo) h3{padding-right:46px;}
+.prod:has(.pselo) .selo{margin-right:46px;}
+#vitrine{padding-top:38px !important; margin-top:-14px;}
+
+</style>
 </head>
 <body>
 <div class="brilhos" aria-hidden="true">
@@ -885,7 +1078,8 @@
 <div class="wrap" id="topo">
   <header class="hero band">
     <div class="hero-content">
-      <p class="eyebrow">@amoradestinymatrix</p>
+      <img class="mono" src="monograma.png" alt="Amora Matrix" width="263" height="357">
+      <p class="eyebrow">welcome to amora matrix</p>
       <p class="kicker">discover what your</p>
       <h1>birth date</h1>
       <p class="script">reveals about you</p>
@@ -968,6 +1162,7 @@
       <h2 class="sec-title">The Matrix of Destiny</h2>
     </div>
     <div class="sobre-body">
+      <figure class="oval" aria-hidden="true"><img class="oval-foto" src="leitura-matriz.jpg" alt=""><img class="oval-moldura" src="moldura.webp" alt=""></figure>
       <p>The <b>Matrix of Destiny</b> is an energetic map revealed by your date of birth. From the day, month, and year you arrived in the world, it draws an octagram — two overlapping squares forming an eight-pointed star — and places the <b>22 Major Arcana</b> of the Tarot along it. Every number that appears on your chart is a living archetype, with a gift to offer and a challenge to integrate.</p>
       <p>The method was systematized in 2006 by the Russian mystic Natalia Ladini, who joined the wisdom of numerology to the symbolic language of the arcana. The result is a portrait of the soul: not a fixed prediction of the future, but a map of the <b>potentials</b> you brought into this life — and of the directions for growth it points to.</p>
       <p>Each position on the octagram speaks to an area of life. The <b>karmic tail</b> reveals what you carry from other lives; the <b>center</b>, your essence and your mission; the <b>love and money lines</b>, your patterns in relationships and your relationship with prosperity; the <b>age cycles</b>, the energy governing each phase of your path. Reading the Matrix means learning the invisible language that already organizes your story.</p>
@@ -1155,6 +1350,7 @@
 
   <div class="camada-final">
   <section class="final band">
+    <a class="toalhinha" href="#catalogo" aria-label="See the readings"><img src="toalhinha.webp" alt=""><span><b>Readings</b><i>here</i></span></a>
     <h2>You have seen the chart.<br>Now read what it says.</h2>
     <p>The preview shows you your arcana. The complete reading tells the story they form together — and what to do with it.</p>
     <div class="cta-row">
@@ -1194,7 +1390,19 @@
 const WHATSAPP='5514996056079';
 function waLink(msg){ return 'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg); }
 const PRODUTOS=[
- {nome:'Complete Matrix of Destiny', preco:'USD $15', cor:'#5B2A86',
+ {nome:'Past Life Reading', preco:'', cor:'#6B2D3C', embreve:true, sel:'vidapassada',
+  destaque:'The life your soul remembers most',
+  nota:'our new flagship · 15 to 20 pages, illustrated',
+  itens:['Your matrix, with your karmic tail highlighted',
+         'The story of your past life: who you were, what you did, how it ended',
+         'Hand-painted illustrations of that life',
+         'What you brought back into this life',
+         'Your father\u2019s line and your mother\u2019s line',
+         'Money and your past lives',
+         'A four-week practice to work with it'],
+  msg:'Hi! I\u2019d like to know when the Past Life Reading is ready \u2728'},
+
+  {nome:'Complete Matrix of Destiny', sel:'completa', preco:'USD $15', cor:'#5B2A86',
   destaque:'The ten zones of your chart, read one by one',
   nota:'10 sections · the most complete reading',
   itens:['Past life — your karmic tail and how to heal it',
@@ -1210,7 +1418,7 @@ const PRODUTOS=[
   msg:'Hi! I\u2019d like the Complete Matrix of Destiny reading \u2728',
   url:'https://pay.hotmart.com/P108187336W'},
 
- {nome:'Soulmate Reading', preco:'USD $9.90', cor:'#B0457A',
+ {nome:'Soulmate Reading', sel:'alma', preco:'USD $9.90', cor:'#B0457A',
   destaque:'Who they are, how to recognize them, where to meet',
   nota:'the love line of your chart',
   itens:['The block that has been keeping love away',
@@ -1222,7 +1430,7 @@ const PRODUTOS=[
   msg:'Hi! I\u2019d like the Soulmate Reading \uD83D\uDC9C',
   url:'https://pay.hotmart.com/G108187939A'},
 
- {nome:'Compatibility Reading', preco:'USD $12.50', cor:'#C9574F', novo:true,
+ {nome:'Compatibility Reading', sel:'compat', preco:'USD $12.50', cor:'#C9574F', novo:true,
   destaque:'Two birth dates, one couple matrix',
   nota:'the matrix of your relationship',
   itens:['The core energy of your relationship',
@@ -1234,7 +1442,7 @@ const PRODUTOS=[
   msg:'Hi! I’d like the Compatibility Reading 💞',
   url:'https://pay.hotmart.com/J108538331H'},
 
- {nome:'Talents Matrix', preco:'USD $9.90', cor:'#A8526B',
+ {nome:'Talents Matrix', sel:'talentos', preco:'USD $9.90', cor:'#A8526B',
   destaque:'The gift you were born with, and where it pays off',
   nota:'the talent line of your chart',
   itens:['Your talent line, read in three arcana',
@@ -1246,7 +1454,7 @@ const PRODUTOS=[
   msg:'Hi! I\u2019d like the Talents Matrix reading \u2728',
   url:'https://go.hotmart.com/F108187982G?dp=1'},
 
- {nome:'Year Matrix 2027', preco:'USD $9.90', cor:'#8E3E9C',
+ {nome:'Year Matrix 2027', sel:'ano', preco:'USD $9.90', cor:'#8E3E9C',
   destaque:'The energy ruling your 2027, before the year begins',
   nota:'your personal forecast for the year',
   itens:['Your ruling arcanum in 2027',
@@ -1280,7 +1488,7 @@ function renderVitrine(){
     if(p.embreve){
       return '<div class="prod embreve">'+
         '<div class="ptop" style="background:'+p.cor+'"></div>'+
-        '<p class="selo">Coming soon</p>'+
+        (p.sel?'<img class="pselo" src="selos/'+p.sel+'.png" alt="" width="86" height="86" loading="lazy">':'')+'<p class="selo">Coming soon</p>'+
         '<h3>'+p.nome+'</h3>'+
         '<p class="pd">'+p.destaque+'</p>'+
         '<p class="pn">'+p.nota+'</p>'+
@@ -1291,7 +1499,7 @@ function renderVitrine(){
     }
     return '<div class="prod">'+
       '<div class="ptop" style="background:'+p.cor+'"></div>'+
-      (p.novo?'<p class="selo selo-novo">New</p>':'')+
+      (p.sel?'<img class="pselo" src="selos/'+p.sel+'.png" alt="" width="86" height="86" loading="lazy">':'')+(p.novo?'<p class="selo selo-novo">New</p>':'')+
       '<h3>'+p.nome+'</h3>'+
       '<p class="pd">'+p.destaque+'</p>'+
       (p.nota?'<p class="pn">'+p.nota+'</p>':'')+
