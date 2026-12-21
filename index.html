@@ -1058,6 +1058,27 @@ label{color:var(--soft) !important;}
 .leque .selo-pdf{background:rgba(22,48,32,.96);color:#F1EADB;box-shadow:0 14px 30px -18px rgba(16,30,20,.7)}
 
 </style>
+
+<style id="abas">
+.abas{display:flex; gap:26px; border-bottom:1px solid rgba(47,26,30,.14); margin:0 0 24px; position:relative; z-index:2}
+.aba{appearance:none; background:none !important; border:0; border-bottom:2px solid transparent; margin-bottom:-1px; padding:4px 2px 12px; cursor:pointer;
+  font:400 13px "Jost",system-ui,sans-serif; letter-spacing:.2em; text-transform:uppercase; color:#7A6668; transition:color .2s,border-color .2s}
+.aba:hover{color:#3E161A}
+.aba.on{color:#3E161A; border-bottom-color:#3E161A}
+.aba-painel[hidden]{display:none !important}
+.tb-pares{display:grid; grid-template-columns:1fr auto 1fr; gap:18px; align-items:start}
+.tb-pessoa .tb-quem{font:400 12px "Jost",sans-serif; letter-spacing:.22em; text-transform:uppercase; color:#A8456B; margin:0 0 10px}
+.tb-pessoa .field{margin-bottom:10px}
+.tb-pessoa .field label{display:block}
+.tb-pessoa input,.tb-pessoa select{width:100%; max-width:100%; box-sizing:border-box; min-width:0}
+.tb-pares>*,.tb-datas .field,.tb-pessoa .field{min-width:0}
+.tb-datas{display:grid; grid-template-columns:1fr 1.3fr 1.1fr; gap:8px}
+.tb-e{font:italic 400 34px "EB Garamond",Georgia,serif; color:#A8456B; align-self:center; padding-top:20px}
+.aba-painel .tb-go{width:100%; margin-top:16px}
+.tb-err{color:#A8456B; font-size:15px; margin:10px 2px 0; min-height:0}
+.tb-err:empty{display:none}
+@media (max-width:640px){.tb-pares{grid-template-columns:1fr} .tb-e{padding:0; text-align:center; font-size:28px}}
+</style>
 </head>
 <body>
 <div class="brilhos" aria-hidden="true">
@@ -1125,6 +1146,7 @@ label{color:var(--soft) !important;}
   </header>
 
   <div class="card form">
+    <div class="abas" role="tablist"><button type="button" class="aba on" role="tab" data-aba="ind" aria-selected="true">Personal</button><button type="button" class="aba" role="tab" data-aba="cp" aria-selected="false">Compatibility</button></div><div class="aba-painel" data-painel="ind">
     <div class="form-row">
       <div class="field">
         <label for="dia">Day</label>
@@ -1147,6 +1169,7 @@ label{color:var(--soft) !important;}
     </div>
     <button class="btn" id="go">Show me my chart</button>
     <p class="err" id="err"></p>
+    </div><div class="aba-painel" data-painel="cp" hidden><div class="tb-pares"><div class="tb-pessoa"><p class="tb-quem">You</p><div class="field"><label for="tban">Name (optional)</label><input type="text" id="tban" placeholder="your first name" autocomplete="off"></div><div class="tb-datas"><div class="field"><label for="tbad">Day</label><select id="tbad"></select></div><div class="field"><label for="tbam">Month</label><select id="tbam"></select></div><div class="field"><label for="tbay">Year</label><select id="tbay"></select></div></div></div><span class="tb-e" aria-hidden="true">&amp;</span><div class="tb-pessoa"><p class="tb-quem">Your partner</p><div class="field"><label for="tbbn">Name (optional)</label><input type="text" id="tbbn" placeholder="their first name" autocomplete="off"></div><div class="tb-datas"><div class="field"><label for="tbbd">Day</label><select id="tbbd"></select></div><div class="field"><label for="tbbm">Month</label><select id="tbbm"></select></div><div class="field"><label for="tbby">Year</label><select id="tbby"></select></div></div></div></div><button class="btn tb-go" id="tbGo" type="button">Reveal our couple matrix</button><p class="tb-err" id="tbErr"></p></div>
     <div class="confianca">
       <span><i></i>Free calculation</span>
       <span><i></i>No sign-up</span>
@@ -2463,6 +2486,27 @@ window._cpCalcCasal = calcCasal;   /* usado só nos testes */
 <script>
 (function(){ var f=document.getElementById('ac-frame'); if(!f) return;
   window.addEventListener('message',function(e){ if(e.source===f.contentWindow && e.data && e.data.pvH) f.style.height=Math.max(380,e.data.pvH)+'px'; if(e.source===f.contentWindow && e.data && e.data.pvOpen){ var sc=document.getElementById('astro-compass'); if(sc) sc.classList.add('aberta'); } });
+})();
+</script>
+
+<script id="abas-js">
+(function(){
+  var $=function(i){return document.getElementById(i)};
+  var abas=document.querySelectorAll('.aba');
+  if(!abas.length||!$('cpGo')) return;
+  ['ad','am','ay','bd','bm','by'].forEach(function(k){
+    var src=$('cp'+k), dst=$('tb'+k);
+    if(src&&dst){ dst.innerHTML=src.innerHTML; dst.value=src.value; }
+  });
+  abas.forEach(function(b){ b.addEventListener('click',function(){
+    abas.forEach(function(x){ var on=x===b; x.classList.toggle('on',on); x.setAttribute('aria-selected',on); });
+    document.querySelectorAll('.aba-painel').forEach(function(p){ p.hidden = p.getAttribute('data-painel')!==b.getAttribute('data-aba'); });
+  });});
+  $('tbGo').addEventListener('click',function(){
+    ['an','ad','am','ay','bn','bd','bm','by'].forEach(function(k){ var s=$('tb'+k), d=$('cp'+k); if(s&&d){ d.value=s.value; d.dispatchEvent(new Event('change')); } });
+    $('cpGo').click();
+    var e=$('cpErr'); $('tbErr').textContent = e ? e.textContent : '';
+  });
 })();
 </script>
 </body>
