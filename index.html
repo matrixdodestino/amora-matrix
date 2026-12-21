@@ -1079,6 +1079,16 @@ label{color:var(--soft) !important;}
 .tb-err:empty{display:none}
 @media (max-width:640px){.tb-pares{grid-template-columns:1fr} .tb-e{padding:0; text-align:center; font-size:28px}}
 </style>
+<style id="combos-faixa">
+.cp-sec .sec-title{color:#F1EADB !important;}
+.cp-sec .sec-title em,.cp-sec .sec-title .acento{color:#E7C9C4 !important;}
+.cp-sec .sec-eyebrow{color:#E7C9C4 !important;}
+.cp-sec .sub,.cp-sec .combos-lede{color:rgba(233,226,210,.88) !important;}
+.cp-sec .combos{margin:0 !important; padding:0 !important; border:0 !important;}
+.cp-sec .combo-grid{margin-top:34px;}
+#cpRelay{display:none !important;}
+#cpResult{max-width:860px; margin-left:auto; margin-right:auto;}
+</style>
 </head>
 <body>
 <div class="brilhos" aria-hidden="true">
@@ -1101,7 +1111,7 @@ label{color:var(--soft) !important;}
     <a class="marca" href="#topo"><img class="marca-logo" src="monograma.png" alt="" width="263" height="357"><span class="mn">Amora the Mage</span></a>
     <nav>
       <a href="#comofunciona" class="opcional">How it works</a>
-      <a href="#compatibility" class="opcional">Compatibility</a>
+      <a href="#bundles" class="opcional">Bundles</a>
       <a href="#catalogo">Readings</a>
       <a href="#astro-compass" class="ac-nav">✦ Astro Compass</a>
     </nav>
@@ -1190,6 +1200,38 @@ label{color:var(--soft) !important;}
 
 
 
+  <div id="cpRelay" hidden><div class="cp-form" id="cpBox">
+      <div class="cp-pares">
+        <div class="cp-pessoa">
+          <p class="cp-quem">You</p>
+          <div class="field"><label for="cpan">Name (optional)</label><input type="text" id="cpan" placeholder="your first name" autocomplete="off"></div>
+          <div class="cp-datas">
+            <div class="field"><label for="cpad">Day</label><select id="cpad"></select></div>
+            <div class="field"><label for="cpam">Month</label><select id="cpam"></select></div>
+            <div class="field"><label for="cpay">Year</label><select id="cpay"></select></div>
+          </div>
+        </div>
+        <span class="cp-e" aria-hidden="true">&amp;</span>
+        <div class="cp-pessoa">
+          <p class="cp-quem">Your partner</p>
+          <div class="field"><label for="cpbn">Name (optional)</label><input type="text" id="cpbn" placeholder="their first name" autocomplete="off"></div>
+          <div class="cp-datas">
+            <div class="field"><label for="cpbd">Day</label><select id="cpbd"></select></div>
+            <div class="field"><label for="cpbm">Month</label><select id="cpbm"></select></div>
+            <div class="field"><label for="cpby">Year</label><select id="cpby"></select></div>
+          </div>
+        </div>
+      </div>
+      <button class="btn" id="cpGo" type="button">Reveal our couple matrix</button>
+      <p class="err" id="cpErr"></p>
+      <div class="confianca">
+        <span><i></i>Free</span>
+        <span><i></i>No sign-up</span>
+        <span><i></i>Instant result</span>
+      </div>
+    </div></div>
+  <div id="cpResult" aria-live="polite"></div>
+
   <section class="passos" id="comofunciona">
     <div class="sec-head">
       <p class="sec-eyebrow">As simple as that</p>
@@ -1243,43 +1285,15 @@ label{color:var(--soft) !important;}
     </div>
   </section>
 
-  <section class="cp-sec" id="compatibility" style="margin-top:clamp(56px,9vw,88px)">
-    <div class="sec-head">
-      <p class="sec-eyebrow">Free couple calculator</p>
-      <h2 class="sec-title">Your compatibility, in one matrix</h2>
-      <p class="vitrine-lede" style="margin-bottom:0">Two birth dates make a third chart: the matrix of the relationship itself. Enter both and see the energy at the heart of your bond, why you met and what your love asks for.</p>
-    </div>
-    <div class="cp-form" id="cpBox">
-      <div class="cp-pares">
-        <div class="cp-pessoa">
-          <p class="cp-quem">You</p>
-          <div class="field"><label for="cpan">Name (optional)</label><input type="text" id="cpan" placeholder="your first name" autocomplete="off"></div>
-          <div class="cp-datas">
-            <div class="field"><label for="cpad">Day</label><select id="cpad"></select></div>
-            <div class="field"><label for="cpam">Month</label><select id="cpam"></select></div>
-            <div class="field"><label for="cpay">Year</label><select id="cpay"></select></div>
-          </div>
-        </div>
-        <span class="cp-e" aria-hidden="true">&amp;</span>
-        <div class="cp-pessoa">
-          <p class="cp-quem">Your partner</p>
-          <div class="field"><label for="cpbn">Name (optional)</label><input type="text" id="cpbn" placeholder="their first name" autocomplete="off"></div>
-          <div class="cp-datas">
-            <div class="field"><label for="cpbd">Day</label><select id="cpbd"></select></div>
-            <div class="field"><label for="cpbm">Month</label><select id="cpbm"></select></div>
-            <div class="field"><label for="cpby">Year</label><select id="cpby"></select></div>
-          </div>
-        </div>
+  <section class="cp-sec" id="bundles" style="margin-top:clamp(56px,9vw,88px)">
+    <div class="combos" id="combos" hidden>
+      <div class="sec-head">
+        <p class="sec-eyebrow">Bundles</p>
+        <h2 class="sec-title">Two readings, one price</h2>
       </div>
-      <button class="btn" id="cpGo" type="button">Reveal our couple matrix</button>
-      <p class="err" id="cpErr"></p>
-      <div class="confianca">
-        <span><i></i>Free</span>
-        <span><i></i>No sign-up</span>
-        <span><i></i>Instant result</span>
-      </div>
+      <p class="combos-lede">The Complete Matrix paired with a focused reading — both calculated from your chart, delivered together.</p>
+      <div class="combo-grid" id="comboGrid"></div>
     </div>
-    <div id="cpResult" aria-live="polite"></div>
   </section>
 
   <section class="vitrine" id="catalogo">
@@ -1289,15 +1303,6 @@ label{color:var(--soft) !important;}
     </div>
     <p class="vitrine-lede">Each reading is calculated from your own chart — every part is built on what your birth revealed.</p>
     <div class="carousel" id="vitrine"></div>
-
-    <div class="combos" id="combos" hidden>
-      <div class="sec-head">
-        <p class="sec-eyebrow">Bundles</p>
-        <h2 class="sec-title">Two readings, one price</h2>
-      </div>
-      <p class="combos-lede">The Complete Matrix paired with a focused reading — both calculated from your chart, delivered together.</p>
-      <div class="combo-grid" id="comboGrid"></div>
-    </div>
   </section>
 
   <section class="ac-sec" id="astro-compass">
