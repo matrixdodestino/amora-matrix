@@ -1112,7 +1112,7 @@ label{color:var(--soft) !important;}
     <a class="marca" href="#topo"><img class="marca-logo" src="../monograma.png" alt="" width="263" height="357"><span class="mn">Amora the Mage</span></a>
     <nav>
       <a href="#comofunciona" class="opcional">Cómo funciona</a>
-      <a href="#bundles" class="opcional">Combos</a>
+      <a data-combos hidden style="display:none" href="#bundles" class="opcional">Combos</a>
       <a href="#catalogo">Lecturas</a>
       <a href="#astro-compass" class="ac-nav">✦ Astro Compass</a>
     </nav>
@@ -1286,7 +1286,7 @@ label{color:var(--soft) !important;}
     </div>
   </section>
 
-  <section class="cp-sec" id="bundles" style="margin-top:clamp(56px,9vw,88px)">
+  <section class="cp-sec" id="bundles" style="margin-top:clamp(56px,9vw,88px)" data-combos hidden style="display:none">
     <div class="combos" id="combos" hidden>
       <div class="sec-head">
         <p class="sec-eyebrow">Combos</p>
@@ -1565,7 +1565,7 @@ const COMBOS=[
   url:'#checkout-es-pendiente'}
 ];
 /* >>> true once the three bundle products are published on Hotmart <<< */
-const COMBOS_ATIVOS=true;
+const COMBOS_ATIVOS=false; /* 25/12/2026: escondidos ate criar os combos em espanhol na Hotmart */
 (function(){
   const g=document.getElementById('comboGrid'); if(!g) return;
   if(COMBOS_ATIVOS) document.getElementById('combos').hidden=false;
