@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Tu lectura · Amora the Mage</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F0E4;--cream:#FBF7EE;--white:#FFFDF8;--ink:#2B2A22;--soft:#5A5446;--faint:#8D8574;
+  --green:#2F4A3A;--green2:#3E5E4A;--wine:#7A2E3A;--winep:#F3E1E1;--line:#E2D8C4;--sage:#E7ECE2}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:19px/1.6 'Cormorant Garamond',Georgia,serif;min-height:100vh}
+.topo{background:var(--green);color:#F3EEDF;text-align:center;font:500 10.5px 'Jost',sans-serif;letter-spacing:.26em;text-transform:uppercase;padding:9px 12px}
+.wrap{max-width:640px;margin:0 auto;padding:30px 20px 70px}
+.marca{text-align:center;margin-bottom:24px}
+.marca .n{font:400 44px/1 'Pinyon Script',cursive;color:var(--green)}
+.marca .s{font:500 10px 'Jost',sans-serif;letter-spacing:.3em;color:var(--faint);margin-top:8px;text-transform:uppercase}
+.card{background:var(--white);border:1px solid var(--line);border-radius:6px;padding:30px 26px;box-shadow:0 22px 50px -36px rgba(47,74,58,.5);position:relative}
+.card:before{content:"";position:absolute;inset:7px;border:1px solid #EDE4D2;border-radius:3px;pointer-events:none}
+.kick{font:600 10.5px 'Jost',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--wine);margin:0 0 8px}
+h1{font:500 clamp(30px,6vw,40px)/1.1 'Cormorant Garamond',Georgia,serif;margin:0 0 12px;color:var(--green)}
+h1 em{font-style:italic;color:var(--wine)}
+p{margin:0 0 14px;color:var(--soft)}
+label{display:block;font:500 11.5px 'Jost',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:16px 0 6px}
+input,select{width:100%;font:17px 'Jost',sans-serif;color:var(--ink);background:var(--cream);border:1px solid #D6CBB4;border-radius:8px;padding:12px 14px;outline:none}
+input:focus,select:focus{border-color:var(--green);box-shadow:0 0 0 3px rgba(47,74,58,.15)}
+.linha{display:grid;grid-template-columns:1fr 1.6fr 1.2fr;gap:8px}
+.opcoes{display:flex;gap:8px;flex-wrap:wrap}
+.opcoes label{margin:0;text-transform:none;letter-spacing:0;font:16px 'Jost',sans-serif;color:var(--ink);background:var(--cream);border:1px solid #D6CBB4;border-radius:999px;padding:9px 16px;cursor:pointer}
+.opcoes input{display:none}
+.opcoes label:has(input:checked){border-color:var(--green);background:var(--sage);color:var(--green);font-weight:600}
+.btn{display:block;width:100%;margin-top:22px;border:0;border-radius:999px;background:var(--green);color:#fff;font:500 15px 'Jost',sans-serif;letter-spacing:.08em;padding:15px 20px;cursor:pointer;text-align:center;text-decoration:none}
+.btn:hover{background:var(--green2)}
+.btn.sec{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.btn[disabled]{opacity:.6;cursor:wait}
+.aviso{background:var(--sage);border:1px solid #D3DCCB;border-radius:8px;padding:12px 14px;font-size:17px;color:var(--soft);margin-top:16px}
+.erro{background:#FBEDEE;border:1px solid #E9C9CD;color:var(--wine);border-radius:8px;padding:12px 14px;font-size:17px;margin:12px 0}
+.item{display:flex;gap:14px;align-items:center;background:var(--cream);border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin-top:10px;cursor:pointer}
+.item:hover{border-color:var(--green)}
+.item .ic{font:400 30px/1 'Pinyon Script',cursive;color:var(--wine);width:34px;text-align:center}
+.item b{font:600 15px 'Jost',sans-serif;color:var(--ink)}
+.item small{display:block;font:14px 'Jost',sans-serif;color:var(--faint)}
+.item .seta{margin-left:auto;color:var(--green);font:18px 'Jost',sans-serif}
+.pe{text-align:center;font:14px 'Jost',sans-serif;color:var(--faint);margin-top:24px}
+.pe a{color:var(--green)}
+.voltar{background:none;border:0;font:14px 'Jost',sans-serif;color:var(--green);cursor:pointer;padding:0;margin-bottom:14px}
+.oculto{display:none!important}
+.spin{display:inline-block;width:16px;height:16px;border:2px solid rgba(255,255,255,.5);border-top-color:#fff;border-radius:50%;animation:g .8s linear infinite;vertical-align:-3px;margin-right:8px}
+@keyframes g{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="topo" id="topo"></div>
+<div class="wrap">
+  <div class="marca"><div class="n">Amora the Mage</div><div class="s" id="sub"></div></div>
+
+  <div id="vEntrar" class="card oculto">
+    <p class="kick" data-t="areaKick"></p>
+    <h1 data-h="entrarH"></h1>
+    <p data-t="entrarP"></p>
+    <div id="erroEntrar" class="erro oculto" data-t="entrarErro"></div>
+    <form id="fEntrar">
+      <label for="email" data-t="seuEmail"></label>
+      <input id="email" name="email" type="email" required autocomplete="email" placeholder="tu@email.com">
+      <div id="blocoSenha" class="oculto"><label for="senha">Contraseña</label><input id="senha" type="password" autocomplete="current-password"></div>
+      <button class="btn" type="submit" id="bEntrar" data-t="entrar"></button>
+    </form>
+  </div>
+
+  <div id="vVazio" class="card oculto">
+    <p class="kick" data-t="quaseKick"></p>
+    <h1 data-h="vazioH"></h1>
+    <p data-t="vazioP"></p>
+    <a class="btn sec" id="sairVazio" href="#" data-t="outroEmail"></a>
+  </div>
+
+  <div id="vLista" class="card oculto">
+    <p class="kick" data-t="areaKick"></p>
+    <h1 data-h="listaH"></h1>
+    <p data-t="listaP"></p>
+    <div id="lista"></div>
+  </div>
+
+  <div id="vForm" class="card oculto">
+    <button class="voltar" data-t="voltar" onclick="lista()"></button>
+    <p class="kick" id="fKick"></p>
+    <h1 data-h="formH"></h1>
+    <p data-t="formP"></p>
+    <label for="nome" data-t="nome"></label>
+    <input id="nome" maxlength="60" autocomplete="given-name">
+    <label data-t="nasc"></label>
+    <div class="linha"><select id="dia"></select><select id="mes"></select><select id="ano"></select></div>
+    <div id="blocoRg"><label data-t="rgL"></label>
+      <div class="opcoes"><label><input type="radio" name="rg" value="f" checked><span data-t="rgF"></span></label><label><input type="radio" name="rg" value="m"><span data-t="rgM"></span></label></div></div>
+    <div id="blocoPg" class="oculto"><label data-t="pgL"></label>
+      <div class="opcoes"><label><input type="radio" name="pg" value="m" checked><span data-t="pgM"></span></label><label><input type="radio" name="pg" value="f"><span data-t="pgF"></span></label></div></div>
+    <div id="blocoDois" class="oculto">
+      <label for="nome2" data-t="nome2"></label>
+      <input id="nome2" maxlength="60">
+      <label data-t="nasc2"></label>
+      <div class="linha"><select id="dia2"></select><select id="mes2"></select><select id="ano2"></select></div>
+    </div>
+    <div class="aviso" data-t="avisoData"></div>
+    <div id="erroForm" class="erro oculto"></div>
+    <button class="btn" id="gerar" data-t="gerar"></button>
+  </div>
+
+  <div id="vPronta" class="card oculto">
+    <button class="voltar" data-t="voltar" onclick="lista()"></button>
+    <p class="kick" id="pKick"></p>
+    <h1 data-h="prontaH"></h1>
+    <div class="item" style="cursor:default"><div class="ic">✿</div><div><b id="quem"></b><small id="quando"></small></div></div>
+    <div id="erroPronta" class="erro oculto"></div>
+    <button class="btn" id="baixar" data-t="baixar"></button>
+    <a class="btn sec oculto" id="abrir" target="_blank" rel="noopener" data-t="abrir"></a>
+    <p class="pe" style="margin-top:14px" data-t="denovo"></p>
+  </div>
+
+  <div class="pe"><span data-t="ajuda"></span> <a href="https://wa.me/5514996056079" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://instagram.com/amorathemage" target="_blank" rel="noopener">Instagram</a><br><a id="sair" href="#" data-t="sair"></a></div>
+</div>
+
+<script>
+const CFG={lang:'es',grupo:'es',v:'2'};
+const API='https://amora-matrix.matrixdodestino.workers.dev';
+let memoria=null;
+const ficha={ler(){try{return localStorage.getItem('am_es')||memoria}catch(e){return memoria}},guardar(t){memoria=t;try{t?localStorage.setItem('am_es',t):localStorage.removeItem('am_es')}catch(e){}}};
+const api=(rota,opc={})=>{const t=ficha.ler();return fetch(API+rota,{...opc,cache:'no-store',headers:{...(opc.headers||{}),...(t?{Authorization:'Bearer '+encodeURIComponent(t)}:{})}})};
+const ASSETS='/assets/';
+const TX={
+es:{topo:'Tu lectura · entregada con cariño',sub:'Lecturas para el alma',areaKick:'Tu espacio de lectura',entrarH:'Entra con el email <em>de la compra</em>',
+ entrarP:'Usa el mismo email que pusiste en el pago. Tu lectura queda guardada en él.',entrarErro:'No encontré una compra con ese email. Revisa que sea el mismo del pago. Si acabas de comprar, espera un minuto e inténtalo de nuevo.',
+ seuEmail:'Tu email',entrar:'Entrar',quaseKick:'Casi listo',vazioH:'No encontré una lectura <em>en este email</em>',vazioP:'Puede que la compra se haya hecho con otro email, o que el pago todavía se esté confirmando.',
+ outroEmail:'Entrar con otro email',listaH:'Tus <em>lecturas</em>',listaP:'Elige una lectura para abrirla.',voltar:'← volver',formH:'Ahora solo <em>completa</em>',
+ formP:'La lectura se calcula a partir de un nombre y una fecha de nacimiento completa.',nome:'Nombre (tal como aparecerá en la portada)',nasc:'Fecha de nacimiento',
+ rgL:'La lectura es para',rgF:'una mujer',rgM:'un hombre',pgL:'La pareja que buscas es',pgM:'un hombre',pgF:'una mujer',
+ nome2:'Nombre de tu pareja',nasc2:'Fecha de nacimiento de tu pareja',
+ avisoData:'Revisa la fecha con calma: cada compra vale para <b>una</b> fecha de nacimiento, y queda guardada en cuanto se crea la lectura.',
+ gerar:'Crear mi lectura',prontaH:'Tu lectura <em>está lista</em>',baixar:'Descargar el PDF',abrir:'Abrir el PDF',denovo:'Puedes descargarla de nuevo cuando quieras desde esta página.',
+ ajuda:'¿Algo no funciona? Escríbeme por',sair:'Salir',dia:'día',mes:'mes',ano:'año',
+ meses:['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'],
+ data:(d,m,y,M)=>d+' de '+M[m-1]+' de '+y,nascEm:'nacimiento: ',preparando:'Preparando tu lectura…',baixando:'Cargando la lectura (solo la primera vez)…',
+ eNome:'Escribe el nombre para la portada.',eData:'Elige el día, el mes y el año de nacimiento.',eExiste:'Esa fecha no existe. Revisa el día y el mes.',eNome2:'Escribe el nombre y la fecha de nacimiento de tu pareja.',
+ confirma:(n,dt)=>'¿Confirmas? '+n+', nacimiento el '+dt+'. Esta fecha quedará guardada en tu compra.',novo:'nueva',pronta:'lista',mapa:'mapa interactivo · abrir',
+ erros:{sem_compra:'No encontré una compra activa para este email.',limite:'Esta lectura se descargó muchas veces. Escríbeme por WhatsApp y la libero.',data:'Revisa la fecha de nacimiento.',entrar:'Tu sesión expiró. Entra de nuevo con tu email.',carga:'La lectura no pudo cargar. Revisa tu conexión e inténtalo de nuevo.'},
+ outra:(n,dt)=>'Esta compra ya está guardada para '+(n?n+', ':'')+dt+'. Para otra fecha hace falta una nueva compra.',falha:'Algo salió mal. Inténtalo de nuevo o escríbeme por WhatsApp.',arquivo:'LECTURA'}
+}[CFG.lang];
+const $=id=>document.getElementById(id);
+document.querySelectorAll('[data-t]').forEach(e=>e.innerHTML=TX[e.dataset.t]);
+document.querySelectorAll('[data-h]').forEach(e=>e.innerHTML=TX[e.dataset.h]);
+$('topo').textContent=TX.topo; $('sub').textContent=TX.sub;
+$('sair').onclick=$('sairVazio').onclick=e=>{e.preventDefault();ficha.guardar(null);COMPRAS=[];mostra('vEntrar');};
+$('fEntrar').onsubmit=async e=>{
+  e.preventDefault(); const cx=$('erroEntrar'), b=$('bEntrar'); cx.classList.add('oculto'); b.disabled=true;
+  try{
+    const r=await fetch(API+'/entrar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:$('email').value,senha:$('senha').value})});
+    const j=await r.json();
+    if(j.erro==='pede_senha'){ $('blocoSenha').classList.remove('oculto'); $('senha').focus(); return; }
+    if(!j.ok){ cx.innerHTML=j.erro==='sem_compra'?TX.entrarErro:j.erro==='senha'?'La contraseña no coincide.':TX.falha; cx.classList.remove('oculto'); return; }
+    $('senha').value=''; ficha.guardar(j.token); await inicio();
+  }catch(x){ cx.textContent='No pude conectar. Revisa tu conexión e inténtalo de nuevo.'; cx.classList.remove('oculto'); }
+  finally{ b.disabled=false; }
+};
+function abreMapa(){ const f=document.createElement('form'); f.method='post'; f.action=API+'/entrar'; const i=document.createElement('input'); i.type='hidden'; i.name='token'; i.value=ficha.ler(); f.appendChild(i); document.body.appendChild(f); f.submit(); f.remove(); }
+let COMPRAS=[],COMPRA=null;
+function mostra(id){['vEntrar','vVazio','vLista','vForm','vPronta'].forEach(v=>$(v).classList.toggle('oculto',v!==id));$('sair').classList.toggle('oculto',id==='vEntrar');window.scrollTo(0,0);}
+let carregando=null;
+function carregaDesenho(){
+  if(window.desenharCarta) return Promise.resolve();
+  if(carregando) return carregando;
+  carregando=new Promise((ok,falha)=>{const s=document.createElement('script');s.src=ASSETS+'carta-'+CFG.lang+'.js?v='+CFG.v;s.onload=ok;s.onerror=()=>{carregando=null;falha(new Error(TX.erros.carga));};document.head.appendChild(s);});
+  return carregando;
+}
+function enche(d,m,a){
+  $(d).add(new Option(TX.dia,'')); for(let i=1;i<=31;i++) $(d).add(new Option(i,i));
+  $(m).add(new Option(TX.mes,'')); TX.meses.forEach((x,i)=>$(m).add(new Option(x,i+1)));
+  $(a).add(new Option(TX.ano,'')); for(let i=new Date().getFullYear();i>=1925;i--) $(a).add(new Option(i,i));
+}
+enche('dia','mes','ano'); enche('dia2','mes2','ano2');
+const dt=(d,m,y)=>TX.data(d,m,y,TX.meses);
+const base=p=>p.replace(/^es_/,'');
+function lista(){
+  if(COMPRAS.length===1&&COMPRAS[0].tipo!=='mapa'){ abre(COMPRAS[0]); return; }
+  $('lista').innerHTML='';
+  COMPRAS.forEach(c=>{const el=document.createElement('div');el.className='item';
+    el.innerHTML='<div class="ic">✿</div><div><b></b><small></small></div><div class="seta">→</div>';
+    el.querySelector('b').textContent=c.titulo;
+    el.querySelector('small').textContent=c.tipo==='mapa'?TX.mapa:(c.usada?(c.nome||'')+' · '+TX.pronta:TX.novo);
+    el.onclick=()=>abre(c); $('lista').appendChild(el);});
+  mostra('vLista');
+}
+function abre(c){
+  if(c.tipo==='mapa'){ abreMapa(); return; }
+  COMPRA=c; document.querySelectorAll('.voltar').forEach(b=>b.classList.toggle('oculto',COMPRAS.length<2)); const p=base(c.produto);
+  if(c.usada){
+    const [a,b]=c.nasc.split('+'); const [y,m,d]=a.split('-').map(Number);
+    c.dados=c.dados||{nome:c.nome||'',d,m,y,rg:c.rg||'f',pg:c.pg||'m',ano:c.ano};
+    if(b&&!c.dados.d2){const [y2,m2,d2]=b.split('-').map(Number);Object.assign(c.dados,{nome2:c.nome2||'',d2,m2,y2});}
+    $('pKick').textContent=c.titulo; $('quem').textContent=c.nome||c.titulo; $('quando').textContent=TX.nascEm+dt(d,m,y);
+    $('abrir').classList.add('oculto'); $('erroPronta').classList.add('oculto'); mostra('vPronta');
+  }else{
+    $('fKick').textContent=c.titulo;
+    $('blocoPg').classList.toggle('oculto',p!=='alma');
+    $('blocoDois').classList.toggle('oculto',p!=='compat');
+    $('blocoRg').classList.toggle('oculto',CFG.lang!=='es'||p==='compat');
+    $('erroForm').classList.add('oculto'); mostra('vForm');
+  }
+}
+async function inicio(){
+  if(!ficha.ler()){ mostra('vEntrar'); return; }
+  let r; try{ r=await api('/minhas?lang='+CFG.grupo); }catch(e){ mostra('vEntrar'); $('erroEntrar').textContent='No pude conectar. Revisa tu conexión e inténtalo de nuevo.'; $('erroEntrar').classList.remove('oculto'); return; }
+  if(r.status===401){ ficha.guardar(null); mostra('vEntrar'); return; }
+  const j=await r.json(); COMPRAS=(j.compras||[]);
+  if(!COMPRAS.length){ mostra('vVazio'); return; }
+  if(COMPRAS.some(c=>c.tipo!=='mapa')) carregaDesenho().catch(()=>{});
+  lista();
+}
+function nomeArq(c){const l=s=>(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_|_$/g,'').toUpperCase();
+  return (l(c.name)||TX.arquivo)+(c.name2?'_'+l(c.name2):'')+'_'+l(COMPRA.titulo)+'.pdf';}
+async function gera(dados,botao,caixa){
+  caixa.classList.add('oculto');
+  const txt=botao.textContent; botao.disabled=true; botao.innerHTML='<span class="spin"></span>'+(window.desenharCarta?TX.preparando:TX.baixando);
+  try{
+    await carregaDesenho();
+    const r=await api('/gerar',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({produto:COMPRA.produto,...dados})});
+    const j=await r.json();
+    if(!r.ok||!j.ok){
+      if(j.erro==='entrar'){ mostra('vEntrar'); return; }
+      let msg=TX.erros[j.erro]||TX.falha;
+      if(j.erro==='outra_data'){ const [y,m,d]=j.travada.split('+')[0].split('-').map(Number); msg=TX.outra(j.nome,dt(d,m,y)); }
+      throw new Error(msg);
+    }
+    botao.innerHTML='<span class="spin"></span>'+TX.preparando;
+    await new Promise(r=>setTimeout(r,60));
+    const doc=window.desenharCarta(j.cliente);
+    const blob=doc.output('blob'), url=URL.createObjectURL(blob);
+    const a=document.createElement('a'); a.href=url; a.download=nomeArq(j.cliente); document.body.appendChild(a); a.click(); a.remove();
+    $('abrir').href=url; $('abrir').classList.remove('oculto');
+    COMPRA.usada=true; COMPRA.nome=j.cliente.name; COMPRA.nasc=j.nasc; COMPRA.dados=dados;
+    $('pKick').textContent=COMPRA.titulo; $('quem').textContent=j.cliente.name; $('quando').textContent=TX.nascEm+dt(j.cliente.d,j.cliente.m,j.cliente.y);
+    mostra('vPronta'); $('abrir').classList.remove('oculto');
+  }catch(e){ caixa.textContent=e.message||TX.falha; caixa.classList.remove('oculto'); }
+  finally{ botao.disabled=false; botao.textContent=txt; }
+}
+$('gerar').onclick=()=>{
+  const p=base(COMPRA.produto), e=$('erroForm');
+  const nome=$('nome').value.trim(), d=+$('dia').value, m=+$('mes').value, y=+$('ano').value;
+  const rg=document.querySelector('input[name=rg]:checked').value, pg=document.querySelector('input[name=pg]:checked').value;
+  const erro=t=>{e.textContent=t;e.classList.remove('oculto');};
+  if(!nome) return erro(TX.eNome);
+  if(!d||!m||!y) return erro(TX.eData);
+  if(new Date(y,m,0).getDate()<d) return erro(TX.eExiste);
+  const dados={nome,d,m,y,rg:CFG.lang==='es'?rg:'f',pg};
+  if(p==='compat'){
+    const nome2=$('nome2').value.trim(), d2=+$('dia2').value, m2=+$('mes2').value, y2=+$('ano2').value;
+    if(!nome2||!d2||!m2||!y2) return erro(TX.eNome2);
+    if(new Date(y2,m2,0).getDate()<d2) return erro(TX.eExiste);
+    Object.assign(dados,{nome2,d2,m2,y2});
+  }
+  if(!confirm(TX.confirma(nome,dt(d,m,y)))) return;
+  gera(dados,$('gerar'),e);
+};
+$('baixar').onclick=()=>gera(COMPRA.dados,$('baixar'),$('erroPronta'));
+inicio();
+</script>
+</body>
+</html>
