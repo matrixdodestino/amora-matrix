@@ -1943,7 +1943,7 @@ function coverAno(name,dateLabel,ano,v,idade){
 }
 function buildAno(c){
   RG=c.rg; PG=c.pg; resetVariacoes();
-  const ano=c.ano||(new Date().getFullYear()+1);
+  const ano=c.ano||2027;
   const r=compute(c.d,c.m,c.y), idade=idadeNoAno(c.d,c.m,c.y,ano);
   const v=arcanoDoAno(r,idade).val, t=TEXTOS_ANO[v];
   const P=s=>T(textoAno(s,ano));
@@ -1968,7 +1968,7 @@ function buildAno(c){
 
   secaoProgramas(r,'ano','Cuatro \u00b7 los programas',ano);
 
-  newPage(); leadIn('Cinco \u00b7 en la pr\u00e1ctica');
+  newPage(); leadIn('Cuatro \u00b7 en la pr\u00e1ctica');
   h2('\u00bfC\u00f3mo aprovechar al m\u00e1ximo esta energ\u00eda?');
   t.c.forEach(p=>para(P(p)));
   y+=8;
